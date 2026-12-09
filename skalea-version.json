@@ -1,8 +1,8 @@
 {
-  "version": "0.2.2",
-  "build": 2,
-  "min_build": 2,
-  "apk_url": "https://github.com/fanferly/lumiera-releases/releases/download/skalea-v0.2.2/skalea-0.2.2.apk",
-  "sha256": "00ff04386693443a2585e5f5264c30676ca6dff2b9c39838f0eeae00052c0c9c",
-  "notes": "SKALEA v0.2.2 tersedia. Lihat CHANGELOG di repo utama untuk rinciannya."
+  "version": "0.2.3",
+  "build": 3,
+  "min_build": 3,
+  "apk_url": "https://github.com/fanferly/lumiera-releases/releases/download/skalea-v0.2.3/skalea-0.2.3.apk",
+  "sha256": "8b440966c1cc18fb04388e11a95fabef7a561eeca5cf6905e521e5fe90f9abfb",
+  "notes": "SKALEA v0.2.3 tersedia. Lihat CHANGELOG di repo utama untuk rinciannya."
 }
