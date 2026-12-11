@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "build": 2,
+  "min_build": 2,
+  "apk_url": "https://github.com/fanferly/lumiera-releases/releases/download/sisaku-v0.1.0/sisaku-0.1.0.apk",
+  "sha256": "849089ca33c7b17d52d64c490e355a284bd325a6527d19c518788b306948230a",
+  "notes": "SISAKU v0.1.0 tersedia. Lihat CHANGELOG di repo utama untuk rinciannya."
+}
