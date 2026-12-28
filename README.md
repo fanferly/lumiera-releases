@@ -12,6 +12,15 @@
     </td>
   </tr>
   <tr>
+    <td width="104" align="center"><a href="https://github.com/fanferly/lumiera-releases/releases?q=dermaga&amp;expanded=true"><img src="assets/dermaga.png" alt="" width="72" height="72"></a></td>
+    <td width="760">
+      <h3>Dermaga</h3>
+      <p>SSH terminal and file manager in one window, with local terminals too. Open source.<br><sub>Windows, Linux</sub></p>
+      <a href="https://github.com/fanferly/lumiera-releases/releases?q=dermaga&amp;expanded=true"><img src="assets/download.svg" alt="Download Dermaga" height="36"></a>
+      <a href="https://github.com/fanferly/dermaga"><img src="assets/source.svg" alt="Dermaga source code" height="36"></a>
+    </td>
+  </tr>
+  <tr>
     <td width="104" align="center"><a href="https://github.com/fanferly/lumiera-releases/releases?q=touchpad-tray&amp;expanded=true"><img src="assets/touchpad-tray.png" alt="" width="72" height="72"></a></td>
     <td width="760">
       <h3>Touchpad Tray</h3>
@@ -44,6 +53,9 @@
 | --- | --- |
 | **Setup** `.exe` | Windows, with installer |
 | **Portable** `.exe`, or `.exe` without "Setup" | Windows, runs without installing |
+| `win-x64.zip` | Windows, runs without installing: extract it first |
+| `.deb` | Ubuntu and Debian |
+| `.AppImage` | Other Linux systems, runs without installing |
 | `.apk` | Android |
 
 Ignore "Source code (zip)" and "Source code (tar.gz)". GitHub adds them to every release, and they do not contain the app.
